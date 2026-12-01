@@ -1,40 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title></title>
-    <meta charset='utf-8'>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css folder/style.css">
-  </head>
-  <body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Beatles Fan Site</title>
+  <link rel="stylesheet" href="../css%20folder/home-about/style.css">
+</head>
+<body>
   <header>
-    <nav>
-    <ul>
-        <li>
-        <a href="index.html"><img src="../images folder/beatles_logo.png" alt="The Beatles"></a>
-        </li>
-        <li class="non-logo-nav">
-        <a href="merchandise.html">Merchandise</a>
-        </li>
-        <li class="non-logo-nav">
-        <a href="music.html">Our Music</a>
-        </li>
-        <li class="non-logo-nav">
-        <a href="about.html">About Us</a>
-        </li>
-    </ul>
-  </nav>
+    <nav aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-current="page">
+        <img src="../images%20folder/beatles_logo.png" alt="The Beatles home">
+      </a>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="music.html">Our Music</a></li>
+        <li><a href="merchandise.html">Merchandise</a></li>
+      </ul>
+    </nav>
   </header>
-    <section id="hero-section">
-    <img id="hero-img" src="../images folder/beatles-hero.webp" >
-    </section>
+
   <main>
-    <section id="Roof-top-concert">
-    <iframe id="roof-video" title="vimeo-player" src="https://player.vimeo.com/video/865419505?autoplay=1&h=2152707f4e" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen></iframe>
+    <img id="hero-img" src="../images%20folder/beatles-hero.webp" alt="The Beatles band photograph">
+
+    <div class="page-content">
+      <iframe id="roof-video" src="https://player.vimeo.com/video/865419505?autoplay=1&amp;h=2152707f4e"
+        title="The Beatles rooftop concert" loading="lazy" allowfullscreen></iframe>
+    </div>
+
+    <section class="page-content">
+      <h1>The Beatles &mdash; World Tour 2027</h1>
+      <h2>THE BEATLES: ALL YOU NEED IS LOVE TOUR</h2>
+      <p>Experience the magic of The Beatles live on their fictional 2027 world tour, featuring five unforgettable nights across the globe.</p>
+
+      <article class="card">
+        <p><time datetime="2027-05-15">15 MAY 2027 &middot; SATURDAY</time></p>
+        <h3>London, United Kingdom</h3>
+        <p>Wembley Stadium</p>
+        <p>Doors: 5:30 PM &middot; Show: 7:30 PM</p>
+        <p class="price">From &pound;85</p>
+        <button type="button" disabled>Get Tickets</button>
+      </article>
+
+      <article class="card">
+        <p><time datetime="2027-05-22">22 MAY 2027 &middot; SATURDAY</time></p>
+        <h3>New York, USA</h3>
+        <p>Madison Square Garden</p>
+        <p>Doors: 6:00 PM &middot; Show: 8:00 PM</p>
+        <p class="price">From $120</p>
+        <button type="button" disabled>Get Tickets</button>
+      </article>
+
+      <article class="card">
+        <p><time datetime="2027-06-05">5 JUN 2027 &middot; SATURDAY</time></p>
+        <h3>Paris, France</h3>
+        <p>Accor Arena</p>
+        <p>Doors: 6:00 PM &middot; Show: 8:00 PM</p>
+        <p class="price">From &euro;95</p>
+        <button type="button" disabled>Get Tickets</button>
+      </article>
+
+      <article class="card">
+        <p><time datetime="2027-06-19">19 JUN 2027 &middot; SATURDAY</time></p>
+        <h3>Tokyo, Japan</h3>
+        <p>Tokyo Dome</p>
+        <p>Doors: 5:00 PM &middot; Show: 7:00 PM</p>
+        <p class="price">From &yen;14,000</p>
+        <button type="button" disabled>Get Tickets</button>
+      </article>
+
+      <article class="card">
+        <p><time datetime="2027-07-03">3 JUL 2027 &middot; SATURDAY</time></p>
+        <h3>Sydney, Australia</h3>
+        <p>Accor Stadium</p>
+        <p>Doors: 5:30 PM &middot; Show: 7:30 PM</p>
+        <p class="price">From A$150</p>
+        <button type="button" disabled>Get Tickets</button>
+      </article>
     </section>
   </main>
-  <footer>
-  </footer>
-  </body>
-</html>
 
+  <footer>
+    <p>The Beatles</p>
+    <p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="merchandise.html">Merchandise</a> | <a href="music.html">Our Music</a></p>
+  </footer>
+</body>
+</html>

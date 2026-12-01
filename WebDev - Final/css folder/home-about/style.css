@@ -1,0 +1,213 @@
+/* Site colours and the base font size. */
+:root {
+    font-size: 100%;
+    color-scheme: dark;
+    --primary-color: #000;
+    --secondary-color: #fff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    line-height: 1.5;
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+}
+
+/* Clamp lets headings grow within set font sizes. */
+h1, h2, h3 {
+    margin: 0 0 0.5em;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 1.2rem + 2.5vw, 2.6rem);
+}
+
+h2 {
+    font-size: clamp(1.3rem, 1.1rem + 1vw, 1.8rem);
+}
+
+h3 {
+    font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+}
+
+p {
+    margin: 0 0 0.8em;
+}
+
+a {
+    color: var(--secondary-color);
+}
+
+a:focus {
+    outline: 2px solid var(--secondary-color);
+}
+
+/* The menu links can wrap on small screens. */
+nav {
+    overflow: auto;
+    padding: 0.5em 5%;
+    border-bottom: 1px solid var(--secondary-color);
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.4em 0.6em;
+    text-decoration: none;
+}
+
+nav a:hover, nav a:focus, nav .current-page {
+    text-decoration: underline;
+}
+
+nav img {
+    display: block;
+    width: 18vw;
+}
+
+/* Space around the main content and lists. */
+.page-content {
+    width: 90%;
+    margin: 0 5%;
+    padding: 1.75em 0;
+}
+
+.page-content section {
+    margin-top: 1.5em;
+}
+
+main ul {
+    margin: 0 0 1em;
+    padding-left: 1.5em;
+}
+
+/* Keep the photos and concert video within the page. */
+#hero-img, figure img, #roof-video {
+    display: block;
+    width: 100%;
+}
+
+figure {
+    margin: 0 0 1em;
+}
+
+figcaption {
+    margin-top: 0.5em;
+    font-size: 0.9rem;
+}
+
+#roof-video {
+    height: 51vw;
+    margin-bottom: 1em;
+    border: 0;
+}
+
+/* Album table with one border between cells. */
+table {
+    width: 100%;
+    margin: 1em 0;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: 0.5em;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid var(--secondary-color);
+    padding: 0.5em;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Tour dates and ticket buttons. */
+.card {
+    margin-bottom: 1em;
+    padding: 1em;
+    border: 1px solid var(--secondary-color);
+}
+
+.price {
+    font-weight: bold;
+}
+
+button {
+    border: 1px solid var(--secondary-color);
+    padding: 0.5em 0.75em;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+}
+
+button:disabled {
+    border-style: dashed;
+    cursor: not-allowed;
+}
+
+/* A border separates the footer from the page. */
+footer {
+    padding: 1em 5%;
+    border-top: 1px solid var(--secondary-color);
+    text-align: center;
+}
+
+footer p {
+    margin: 0.4em 0;
+}
+
+/* Adjust the menu, photos and tour cards on wider screens. */
+@media (min-width: 48em) {
+    nav .logo {
+        float: left;
+    }
+
+    nav ul {
+        float: right;
+        padding-top: 0.4em;
+    }
+
+    nav img {
+        width: 7vw;
+    }
+
+    .page-content {
+        width: 76%;
+        margin: 0 12%;
+    }
+
+    #hero-img {
+        width: 60%;
+        margin: 0 20%;
+    }
+
+    .band-photo {
+        width: 75%;
+    }
+
+    #roof-video {
+        height: 43vw;
+    }
+
+    .card {
+        display: inline-block;
+        vertical-align: top;
+        width: 43%;
+        padding: 2%;
+        margin-right: 2%;
+    }
+}
