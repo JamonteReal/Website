@@ -94,8 +94,8 @@ main ul {
     padding-left: 1.5em;
 }
 
-/* Keep the photos and concert video within the page. */
-#hero-img, figure img, #roof-video {
+/* Keep the photos and players within the page. */
+#hero-img, figure img, iframe {
     display: block;
     width: 100%;
 }
@@ -109,10 +109,17 @@ figcaption {
     font-size: 0.9rem;
 }
 
-#roof-video {
-    height: 51vw;
+iframe {
     margin-bottom: 1em;
     border: 0;
+}
+
+#roof-video {
+    height: 51vw;
+}
+
+#spotify-player {
+    height: 28em;
 }
 
 /* Album table with one border between cells. */
