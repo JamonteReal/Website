@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beatles T-Shirt</title>
+  <link rel="stylesheet" href="../css%20folder/style.css">
+</head>
+<body id="top">
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="logo" href="index.html">
+        <img src="../images%20folder/beatles_logo.png" alt="The Beatles home">
+      </a>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="music.html">Our Music</a></li>
+        <li><a href="merchandise.html">Merchandise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <p><a href="merchandise.html">Back to merchandise</a></p>
+    <h1>Beatles T-Shirt</h1>
+
+    <div class="product-details">
+      <figure>
+        <img src="../images%20folder/beatles-tshirt.webp" alt="Sample black T-shirt with a white Beatles design">
+        <figcaption>Sample design for this project.</figcaption>
+      </figure>
+      <section>
+        <h2>Product information</h2>
+        <p>A simple black T-shirt with The Beatles name on the front.</p>
+        <p class="price">Sample price: &euro;25.00</p>
+        <ul>
+          <li>Colour: black</li>
+          <li>Style: short sleeves and a round neck</li>
+          <li>Sizes to look for: S, M, L and XL</li>
+        </ul>
+
+        <!-- Adds the sizing chosen to the amazon search. -->
+        <form action="https://www.amazon.co.uk/s" method="get">
+          <p>
+            <label for="size">Choose a size:</label>
+            <select id="size" name="k">
+              <option value="The Beatles black t shirt small">Small</option>
+              <option value="The Beatles black t shirt medium">Medium</option>
+              <option value="The Beatles black t shirt large">Large</option>
+              <option value="The Beatles black t shirt extra large">Extra large</option>
+            </select>
+          </p>
+          <button type="submit">Find this size on Amazon</button>
+        </form>
+        <p>You can choose a listing and add it to your cart on Amazon. Check the seller's size guide, price and availability before buying.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>The Beatles</p>
+    <p><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="merchandise.html">Merchandise</a> | <a href="music.html">Our Music</a></p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>

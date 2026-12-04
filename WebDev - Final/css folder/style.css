@@ -1,4 +1,4 @@
-/* Site colours and the base font size. */
+/* Site colours and base font size */
 :root {
     font-size: 100%;
     color-scheme: dark;
@@ -15,7 +15,7 @@ body {
     background-color: var(--primary-color);
 }
 
-/* Clamp lets headings grow within set font sizes. */
+/* Headings resize with the screen */
 h1, h2, h3 {
     margin: 0 0 0.5em;
     line-height: 1.2;
@@ -41,11 +41,11 @@ a {
     color: var(--secondary-color);
 }
 
-a:focus {
+a:focus, button:focus, select:focus {
     outline: 2px solid var(--secondary-color);
 }
 
-/* The menu links can wrap on small screens. */
+/* Top menu */
 nav {
     overflow: auto;
     padding: 0.5em 5%;
@@ -78,7 +78,7 @@ nav img {
     width: 18vw;
 }
 
-/* Space around the main content and lists. */
+/* Main content spacing */
 .page-content {
     width: 90%;
     margin: 0 5%;
@@ -94,7 +94,7 @@ main ul {
     padding-left: 1.5em;
 }
 
-/* Keep the photos and players within the page. */
+/* Images and players */
 #hero-img, figure img, iframe {
     display: block;
     width: 100%;
@@ -102,6 +102,11 @@ main ul {
 
 figure {
     margin: 0 0 1em;
+}
+
+/* T-shirt image on the shop page */
+.merch-photo {
+    width: 50%;
 }
 
 figcaption {
@@ -122,7 +127,7 @@ iframe {
     height: 28em;
 }
 
-/* Album table with one border between cells. */
+/* Album table */
 table {
     width: 100%;
     margin: 1em 0;
@@ -141,7 +146,7 @@ th, td {
     vertical-align: top;
 }
 
-/* Tour dates and ticket buttons. */
+/* Tour date boxes */
 .card {
     margin-bottom: 1em;
     padding: 1em;
@@ -152,7 +157,8 @@ th, td {
     font-weight: bold;
 }
 
-button {
+/* Buttons and the size menu */
+select, button {
     border: 1px solid var(--secondary-color);
     padding: 0.5em 0.75em;
     font-family: inherit;
@@ -161,12 +167,35 @@ button {
     background-color: var(--primary-color);
 }
 
+button {
+    display: inline-block;
+    text-decoration: none;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
 button:disabled {
     border-style: dashed;
+    text-decoration: none;
     cursor: not-allowed;
 }
 
-/* A border separates the footer from the page. */
+form {
+    margin: 1em 0;
+}
+
+/* Product details */
+.product-details {
+    overflow: auto;
+}
+
+.product-details section {
+    margin-top: 0;
+}
+
+/* Footer */
 footer {
     padding: 1em 5%;
     border-top: 1px solid var(--secondary-color);
@@ -177,7 +206,7 @@ footer p {
     margin: 0.4em 0;
 }
 
-/* Adjust the menu, photos and tour cards on wider screens. */
+/* Layout for wider screens */
 @media (min-width: 48em) {
     nav .logo {
         float: left;
@@ -204,6 +233,8 @@ footer p {
 
     .band-photo {
         width: 75%;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     #roof-video {
@@ -216,5 +247,16 @@ footer p {
         width: 43%;
         padding: 2%;
         margin-right: 2%;
+    }
+
+    .product-details figure {
+        float: left;
+        width: 44%;
+        margin-right: 5%;
+    }
+
+    .product-details section {
+        float: left;
+        width: 50%;
     }
 }
